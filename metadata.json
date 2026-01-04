@@ -1,0 +1,5 @@
+{
+  "name": "Resistor Reader AI",
+  "description": "Instantly identify resistor values from photos using Gemini 3 Pro Vision. Features bulk upload and Google Search integration for component details.",
+  "requestFramePermissions": []
+}
